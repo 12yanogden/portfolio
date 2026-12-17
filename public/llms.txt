@@ -1,0 +1,14 @@
+# Ryan Ogden
+
+> Ryan Ogden is a software engineer who leads full-stack features from scoping to release, mentors teammates through code review, and cares about clean architecture and good user experiences. B.S. in Computer Science from Brigham Young University.
+
+## About
+
+- [Home and résumé](https://12yanogden.github.io/portfolio#resume): work experience, education, and technical proficiencies
+- [Contact](https://12yanogden.github.io/portfolio/contact)
+- [GitHub](https://github.com/12yanogden)
+
+## Blog
+
+- [All posts](https://12yanogden.github.io/portfolio/blog)
+- [The Mantle of Leadership](https://12yanogden.github.io/portfolio/the-mantle-of-leadership): how a technical lead takes responsibility for outcomes instead of blaming developers, with ten concrete practices

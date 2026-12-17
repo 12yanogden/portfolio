@@ -1,0 +1,32 @@
+---
+import { Icon } from 'astro-icon/components';
+
+import { AUTHOR } from '~/data/author';
+import { getHomePermalink } from '~/utils/permalinks';
+
+const links = [
+  { href: `${getHomePermalink()}#resume`, icon: 'tabler:file-text', label: 'Résumé' },
+  { href: AUTHOR.github, icon: 'tabler:brand-github', label: 'GitHub' },
+  { href: AUTHOR.linkedin, icon: 'tabler:brand-linkedin', label: 'LinkedIn' },
+].filter((link) => link.href);
+---
+
+<aside class="mx-auto max-w-3xl px-6 sm:px-6 mt-10" aria-label="About the author">
+  <div class="border-t dark:border-slate-700 pt-6">
+    <p class="text-sm uppercase tracking-wide text-muted dark:text-slate-400">Written by</p>
+    <p class="text-xl font-bold mt-1">{AUTHOR.name}, {AUTHOR.jobTitle}</p>
+    <p class="mt-2 text-muted dark:text-slate-400">{AUTHOR.summary}</p>
+    <ul class="flex flex-wrap gap-4 mt-3">
+      {
+        links.map(({ href, icon, label }) => (
+          <li>
+            <a class="inline-flex items-center gap-1 text-primary dark:text-blue-400 hover:underline" href={href}>
+              <Icon name={icon} class="w-5 h-5" />
+              {label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</aside>
