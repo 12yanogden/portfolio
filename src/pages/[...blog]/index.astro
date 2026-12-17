@@ -12,6 +12,7 @@ import { getStaticPathsBlogPost, blogPostRobots } from '~/utils/blog';
 import { findImage } from '~/utils/images';
 import type { MetaData } from '~/types';
 import RelatedPosts from '~/components/blog/RelatedPosts.astro';
+import { getBlogPostingSchema } from '~/utils/structuredData';
 
 export const prerender = true;
 
@@ -43,9 +44,24 @@ const metadata = merge(
   },
   { ...(post?.metadata ? { ...post.metadata, canonical: post.metadata?.canonical || url } : {}) }
 ) as MetaData;
+
+const imageUrl = image ? String(new URL(typeof image === 'string' ? image : image.src, Astro.site)) : undefined;
+
+const structuredData = [
+  getBlogPostingSchema({
+    url: String(metadata.canonical || url),
+    title: post.title,
+    description: post.excerpt,
+    publishDate: post.publishDate,
+    updateDate: post.updateDate,
+    image: imageUrl,
+    tags: post.tags?.map((tag) => tag.title),
+    authorName: post.author,
+  }),
+];
 ---
 
-<Layout metadata={metadata}>
+<Layout metadata={metadata} structuredData={structuredData}>
   <SinglePost post={{ ...post, image: image }} url={url}>
     {post.Content ? <post.Content /> : <Fragment set:html={post.content || ''} />}
   </SinglePost>

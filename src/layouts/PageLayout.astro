@@ -10,12 +10,13 @@ import PopulatedHeader from '~/components/widgets/PopulatedHeader.astro';
 
 export interface Props {
   metadata?: MetaData;
+  structuredData?: Array<Record<string, unknown>>;
 }
 
-const { metadata } = Astro.props;
+const { metadata, structuredData } = Astro.props;
 ---
 
-<Layout metadata={metadata}>
+<Layout metadata={metadata} structuredData={structuredData}>
   <slot name="header">
     <PopulatedHeader {...headerData} isSticky showRssFeed showToggleTheme />
   </slot>

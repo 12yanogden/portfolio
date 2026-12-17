@@ -1,5 +1,5 @@
 site:
-  name: Ryan Ogdens Portfolio
+  name: "Ryan Ogden's Portfolio"
   site: 'https://12yanogden.github.io'
   base: '/portfolio'
   trailingSlash: false
@@ -9,9 +9,9 @@ site:
 # Default SEO metadata
 metadata:
   title:
-    default: Ryan Ogdens Portfolio
-    template: '%s — Ryan Ogdens Portfolio'
-  description: 'Ryan Ogdens Portfolio.'
+    default: "Ryan Ogden's Portfolio"
+    template: "%s — Ryan Ogden, Software Engineer"
+  description: 'Ryan Ogden is a software engineer who leads full-stack features from scoping to release, with experience in Laravel, Vue, PHP, Python, AWS and PostgreSQL. Résumé, blog and contact.'
   robots:
     index: true
     follow: true
@@ -23,8 +23,6 @@ metadata:
         height: 628
     type: website
   twitter:
-    handle: '@onwidget'
-    site: '@onwidget'
     cardType: summary_large_image
 
 i18n:

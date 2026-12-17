@@ -1,3 +1,4 @@
+import { AUTHOR } from '~/data/author';
 import type { PaginateFunction } from 'astro';
 import { getCollection } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
@@ -52,7 +53,7 @@ const getNormalizedPost = async (post: CollectionEntry<'post'>): Promise<Post> =
     image,
     tags: rawTags = [],
     category: rawCategory,
-    author,
+    author = AUTHOR.name,
     draft = false,
     metadata = {},
   } = data;

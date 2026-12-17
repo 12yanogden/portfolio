@@ -1,2 +1,6 @@
 User-agent: *
-Disallow:
+Disallow: /_astro/*
+
+Sitemap: https://12yanogden.github.io/portfolio/sitemap-index.xml
+
+# Summary for AI agents and LLM tools: https://12yanogden.github.io/portfolio/llms.txt

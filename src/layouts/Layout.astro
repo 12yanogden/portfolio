@@ -11,6 +11,8 @@ import Metadata from '~/components/common/Metadata.astro';
 import SiteVerification from '~/components/common/SiteVerification.astro';
 import Analytics from '~/components/common/Analytics.astro';
 import BasicScripts from '~/components/common/BasicScripts.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import { getPersonSchema } from '~/utils/structuredData';
 
 // Comment the line below to disable View Transitions
 import { ViewTransitions } from 'astro:transitions';
@@ -19,9 +21,10 @@ import type { MetaData as MetaDataType } from '~/types';
 
 export interface Props {
   metadata?: MetaDataType;
+  structuredData?: Array<Record<string, unknown>>;
 }
 
-const { metadata = {} } = Astro.props;
+const { metadata = {}, structuredData = [] } = Astro.props;
 const { language, textDirection } = I18N;
 ---
 
@@ -35,6 +38,7 @@ const { language, textDirection } = I18N;
     <Metadata {...metadata} />
     <SiteVerification />
     <Analytics />
+    <JsonLd data={[getPersonSchema(), ...structuredData]} />
 
     <!-- Comment the line below to disable View Transitions -->
     <ViewTransitions fallback="swap" />
