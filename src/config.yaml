@@ -10,7 +10,7 @@ site:
 metadata:
   title:
     default: "Ryan Ogden's Portfolio"
-    template: "%s — Ryan Ogden, Software Engineer"
+    template: '%s — Ryan Ogden, Software Engineer'
   description: 'Ryan Ogden is a software engineer who leads full-stack features from scoping to release, with experience in Laravel, Vue, PHP, Python, AWS and PostgreSQL. Résumé, blog and contact.'
   robots:
     index: true
