@@ -23,7 +23,7 @@ In this article, I’ll explore how accountability defines strong leadership, th
 
 ## The Importance of Accountability in Leadership
 
-Leadership accountability isn’t just a nice-to-have; it’s a cornerstone of effective teamwork. When a leader deflects blame, it fractures trust, damages their credibility, and diverts attention from the underlying syndromatic issues at play.
+Leadership accountability isn’t just a nice-to-have; it’s a cornerstone of effective teamwork. When a leader deflects blame, it fractures trust, damages their credibility, and diverts attention from the underlying systemic issues at play.
 
 In my anecdote above, the feature lead chose to ignore critical issues rather than addressing those issues proactively. Now, imagine if blame-shifting became rampant on the team. Collaboration would stagnate as developers hid mistakes and questions, for fear of being vulnerable to criticism. The cycle of finger pointing would spiral into a toxic environment, undermining talent retention, development velocity, and product quality _all at the same time_.
 
@@ -41,7 +41,7 @@ By contrast, proactive accountability creates the opposite effect. When leaders 
    Retaining unskilled developers out of reluctance to remove them is a dereliction of leadership responsibility. Your team should consist only of individuals who can be trusted to reliably contribute.
 
 4. **Code Review Effectively**
-   In my anecdote above, the feature lead was blaming developers for code that he had reviewed and merged. Mediocre code reviews puts responsibility soley on the developers to evaluate code quality, instead of sharing that responsiblity together.
+   In my anecdote above, the feature lead was blaming developers for code that they had reviewed and merged. Mediocre code reviews put responsibility solely on the developers to evaluate code quality, instead of sharing that responsibility together.
 
 5. **Check in Often**
    While developers can be encouraged to reach out with questions, the reality is that some may hesitate — whether out of embarrassment, pride, or both. As a leader, it’s your responsibility to create opportunities for open dialogue, not just theirs. Make it a point to check in with each developer at least once a day. Standup meetings do not suffice. Create a private, judgment-free setting where developers feel comfortable admitting challenges and seeking clarity without fear of criticism.
@@ -49,13 +49,13 @@ By contrast, proactive accountability creates the opposite effect. When leaders 
 6. **Train Developers**
    Although developers are expected to constantly improve their skills, it's the leader's responsibility too. Teach them what you know. In my experience, developers are incredibly receptive.
 
-7. **Keep a Wholeistic Perspective**
-   Every once in awhile a developer will really let you down. Instead of using them as a scapegoat, consider everything else that went wrong. Were expectations clear? Did they have the tools, time, and guidance needed to succeed? Doing so might help identify systematic issues to address.
+7. **Keep a Holistic Perspective**
+   Every once in a while a developer will really let you down. Instead of using them as a scapegoat, consider everything else that went wrong. Were expectations clear? Did they have the tools, time, and guidance needed to succeed? Doing so might help identify systematic issues to address.
 
 8. **Provide Feedback Often**
-   A leader's silence is quickly filled by a developer's own self-doubts or agrandized ego. Do not let developers assume what you think. Take a moment to apologize for their challenges, ask them to change, or thank them for a job well done.
+   A leader's silence is quickly filled by a developer's own self-doubts or aggrandized ego. Do not let developers assume what you think. Take a moment to apologize for their challenges, ask them to change, or thank them for a job well done.
 
-9. **Praise Publically and Often**
+9. **Praise Publicly and Often**
    When I see a developer do something exceptional, I write it down on my "Trophy Wall". That way, I have a prepared list of praiseworthy items to bring up during standups, retrospectives, performance reviews, and recommendation letters.
 
 10. **The Buck Stops Here**
