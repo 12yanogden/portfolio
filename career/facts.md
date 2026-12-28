@@ -1,14 +1,14 @@
 # Facts
 
-Source: Ryan's portfolio site, last updated December 2024. Nothing after that date is recorded here yet.
+Sources: Ryan's portfolio site (December 2024) and Ryan's own account (December 2026).
 
 ## Experience
 
 ### Software Engineer, Pioneering Evolution LLC (Arlington, VA)
 
-January 2023 to present, as of December 2024.
+January 2023 to present, as of December 2026.
 
-- Led development of the "Multiple Baselines" feature, the largest in the product's history. It transformed the core architecture and added a new dimension to military budgeting. See [the story](stories/multiple-baselines.md).
+- Led development of the "Multiple Baselines" feature, the largest in the product's history. It lets users review alternate budgets and merge them into the main budget, much like Git branches. It transformed the core architecture and added a new dimension to military budgeting. See [the story](stories/multiple-baselines.md).
 - Worked with the client to manage scope, planned ahead to remove bottlenecks, and redefined how ticket requirements and test procedures are written.
 - Single-handedly implemented the "Fund Plan Change Worksheet", an anticipated feature that made managing accounts more flexible.
 - Introduced comprehensive code documentation practices.
@@ -16,6 +16,7 @@ January 2023 to present, as of December 2024.
 - Rewrote a script that reconciles breaking changes during deployments.
 - Gave teammates technical guidance in Laravel and Vue, through code reviews and mentorship.
 - Publicly recognized teammates' contributions.
+- In 2026, parallelized the database import process and the testing pipeline, improved application performance, and changed how the team develops features. See [the story](stories/improving-without-waiting.md).
 
 ### Software Design Teaching Assistant, Brigham Young University (Provo, UT)
 
@@ -36,7 +37,7 @@ September 2021 to June 2022.
 
 September 2021 to June 2022.
 
-- Automated update and validation processes. See [the story](stories/peoplesoft-update-automation.md).
+- Automated update and validation processes, eliminating the year-round work of a three-person team. See [the story](stories/peoplesoft-update-automation.md).
 - Wrote 100+ Python, Ansible and Linux shell scripts.
 - Wrote 50+ knowledge base articles for training and cross-training.
 

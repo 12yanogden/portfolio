@@ -14,8 +14,8 @@ I took the initiative to automate it. I wrote Bash scripts for the update proces
 
 ## Result
 
-A six-week implementation became half an hour.
+A six-week implementation became half an hour. The automation completely eliminated the work of the three-person team I was on. What had been year-long jobs became a couple of scripts run once a quarter.
 
 ## Not covered here
 
-The total time saved per year, what made the manual process slow, the hardest part of automating it, and whether the scripts are still in use.
+What happened to the team afterward, the hours saved per year, what made the manual process slow, the hardest part of automating it, and whether the scripts are still in use.
