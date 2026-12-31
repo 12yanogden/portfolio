@@ -62,4 +62,6 @@ They also get to count it as a win. I haven't had a manager take credit for some
 
 I believe in delivering for the team. I also believe in having an ambitious vision. The two aren't in conflict: I do more work, and I do it faster, when I'm fueled by my own ambition instead of strictly by someone else's vision that was put upon me.
 
+It's easy to wait for someone else to motivate you with a vision for the big thing. Usually, it doesn't happen. And when it does, I'm willing to bet it's short-lived, because vision that comes from someone else rarely lasts. It's much better to practice developing vision and ambition from yourself, for yourself.
+
 Management will keep telling you that it's important, but not urgent. Don't argue. Go paint something, and then ask them to turn their head.
