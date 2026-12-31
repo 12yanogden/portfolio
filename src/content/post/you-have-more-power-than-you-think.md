@@ -10,11 +10,15 @@ tags:
   - employee engagement
 ---
 
-Someone new joins the team. They have a vision for the work, and they go after it. Before long they're outperforming everyone, and everyone around them has to react to the changing landscape they've introduced.
+For the longest time, I thought I was the ambitious one. Then he came along.
 
-They usually have the same manager as everyone else. The same backlog. The same meetings. What they have that the others don't is practice.
+He took more initiative than I did. Instead of proposing things we could do, he just did them, and in doing so he began to redefine what was possible on the team.
 
-Here's what I take from that: **you have more power to change how your work operates than you realize, and waiting for someone else to inspire you is how you give it away**.
+Granted, he came into the company as a senior. I came in as an intern. He had more clout and more political capital to spend than I ever did. When he presented a solution, people listened, while I was constantly trying to prove myself.
+
+But his example got me thinking. If I started dropping solutions and redefining the landscape of what's possible, managers would turn their heads. They might even start to think of me as a miracle worker.
+
+So I started doing that. Here's what it taught me: **you have more power to change how your work operates than you realize, and waiting for someone else to inspire you is how you give it away**.
 
 ---
 
@@ -24,7 +28,7 @@ In the third quarter of 2026, [only 29% of U.S. employees were engaged at work](
 
 A lot of that has good reasons behind it. Some jobs aren't good jobs. Some managers are prohibitive and restricting. Some workplaces are toxic. I understand all of that, and no amount of personal ambition makes it okay.
 
-But I've also seen something the surveys might not capture: people who could have vision, and who could be ambitious, but decide not to. They aren't practiced at it, and they aren't willing to make the effort.
+But I've also seen something the surveys might not capture: people who could have vision, and who could be ambitious, but decide not to. They aren't practiced at it, and they aren't willing to make the effort. Then someone comes along who is practiced at it and starts outperforming everyone, and everyone around them has to react to the changing landscape.
 
 ## Borrowed Vision Doesn't Last
 
@@ -42,7 +46,7 @@ They're also the very employees a bad manager is afraid of. You can hear it in h
 
 That's to the manager's own detriment. The people they're hushing are the most ambitious people they have. I've seen this dynamic over and over again.
 
-It doesn't have to go that way. My current managers are the most progressive I've known in this respect, and one of them is more ambitious than I am.
+It doesn't have to go that way. My current managers are the most progressive I've known in this respect. One of them is the person I opened with, and he's still more ambitious than I am.
 
 So if you've been called a boat rocker, don't take it as proof that you're doing something wrong. And if you're the one doing the calling, listen to what they're telling you.
 
