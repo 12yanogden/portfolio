@@ -54,7 +54,7 @@ When he first came to the company, he recognized something in me: unrealized pot
 
 Since then, we've fed off each other. He does something amazing. Then I do something amazing that he didn't think was possible, and that makes him more confident to do the next big thing. We're constantly trying to one-up each other and build each other up, in a collaborative hailstorm of solutions. It has made us invaluable to the team.
 
-I've found that on plenty of teams, a few key players move the team forward. Many people keep their heads down, push the code, and turn tickets. The few launch entirely new dimensions of the product that no one else knew they wanted.
+I've found that on plenty of teams, a few key players move the team forward. Many people keep their heads down, push the code, and turn tickets. They're the backbone of the team, and there's nothing wrong with that. The few launch entirely new dimensions of the product that no one else knew they wanted.
 
 You don't need a title to be one of the few. I started as an intern.
 
