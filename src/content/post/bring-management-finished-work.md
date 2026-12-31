@@ -12,6 +12,8 @@ tags:
 
 "That's important, but not urgent." If you've ever pitched an improvement to your team's workflow, you've probably heard some version of it. The idea is good. Everyone agrees it's good. And it will be done tomorrow, which is to say, never.
 
+I've heard that phrase from managers at many workplaces, and I think I know why. They've all read the same old books. The categories are best known from Stephen Covey's _The 7 Habits of Highly Effective People_, which has been handed from one generation of managers to the next. The irony is that Covey's advice was to spend _more_ time on what's important but not urgent, not to put it off.
+
 I pitched ideas that way for years. Then I stopped pitching and started building. I parallelized our database import process. I parallelized our testing pipeline. Nobody had to approve a plan, because there was no plan to approve. There was only something that worked.
 
 It taught me how to get an improvement adopted: **don't bring management a decision to make; bring them finished work**.
