@@ -56,7 +56,7 @@ They also get to count it as a win. I haven't had a manager take credit for some
    Tested, documented, and ready to use. If your manager has to finish it, you've given them a proposal with extra steps.
 
 6. **Let the Result Make the Argument**
-   I once developed a feature myself while the rest of the team focused on the backlog and performance. Now it's how the team works: several features in parallel, one or two developers on each. A pattern that works is easier to adopt than a pattern that's described.
+   I once developed a feature myself while the rest of the team focused on the backlog and performance. The next one I built with a partner, so two of us know how it works. Now it's how the team works: several features in parallel, one or two developers on each. A pattern that works is easier to adopt than a pattern that's described.
 
 ## Ambition Is Fuel
 
