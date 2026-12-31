@@ -14,7 +14,7 @@ Someone new joins the team. They have a vision for the work, and they go after i
 
 They usually have the same manager as everyone else. The same backlog. The same meetings. What they have that the others don't is practice.
 
-Here's what I take from that: **you have more power than you realize, and waiting for someone else to inspire you is how you give it away**.
+Here's what I take from that: **you have more power to change how your work operates than you realize, and waiting for someone else to inspire you is how you give it away**.
 
 ---
 
@@ -33,6 +33,16 @@ Management has very important responsibilities in the workplace. But too often, 
 It doesn't happen. And when it does, I'm willing to bet it's short-lived. It's one thing to be handed a vision; it's another to have one. The first lasts until the next reorganization. The second goes with you.
 
 That's why it's much better to practice developing vision and ambition from yourself, for yourself.
+
+## Expect to Rock the Boat
+
+I suspect that employees who are willing to rethink how work is done are far more effective. They complete more work, they do it better, and they multiply the team around them.
+
+They're also the very employees a bad manager is afraid of. You can hear it in how they're described: "They have a lot of passion, and they're always having ideas, but why can't they just do as they're told?" The manager sees a boat rocker, someone they would rather just be quiet.
+
+That's to the manager's own detriment. The people they're hushing are the most ambitious people they have. I've seen this dynamic over and over again.
+
+So if you've been called a boat rocker, don't take it as proof that you're doing something wrong. And if you're the one doing the calling, listen to what they're telling you.
 
 ## How to Practice
 
