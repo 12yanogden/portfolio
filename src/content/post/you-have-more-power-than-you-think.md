@@ -48,7 +48,15 @@ That's to the manager's own detriment. The people they're hushing are the most a
 
 It doesn't have to go that way. My current managers are the most progressive I've known in this respect. A couple of them are more ambitious than I am, including the person I opened with.
 
-So if you've been called a boat rocker, don't take it as proof that you're doing something wrong. And if you're the one doing the calling, listen to what they're telling you.
+## Ambition Feeds Ambition
+
+When he first came to the company, he recognized something in me: unrealized potential, visions that weren't being fulfilled, and more ambition than I felt I could deliver. He gave me opportunities to start releasing it, and I'm thankful for that.
+
+Since then, we've fed off each other. He does something amazing. Then I do something amazing that he didn't think was possible, and that makes him more confident to do the next big thing. We're constantly trying to one-up each other and build each other up, in a collaborative hailstorm of solutions. It has made us invaluable to the team.
+
+I've found that on plenty of teams, a few key players move the team forward. Many people keep their heads down, push the code, and turn tickets. The few launch entirely new dimensions of the product that no one else knew they wanted.
+
+You don't need a title to be one of the few. I started as an intern.
 
 ## How to Practice
 
