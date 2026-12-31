@@ -42,6 +42,8 @@ They're also the very employees a bad manager is afraid of. You can hear it in h
 
 That's to the manager's own detriment. The people they're hushing are the most ambitious people they have. I've seen this dynamic over and over again.
 
+It doesn't have to go that way. My current managers are the most progressive I've known in this respect, and one of them is more ambitious than I am.
+
 So if you've been called a boat rocker, don't take it as proof that you're doing something wrong. And if you're the one doing the calling, listen to what they're telling you.
 
 ## How to Practice
