@@ -20,15 +20,21 @@ It taught me how to get an improvement adopted: **don't bring management a decis
 
 ## Why Good Ideas Stall
 
-It's tempting to conclude that management doesn't care. I don't think that's true. Look at what a proposal asks of them.
+It's tempting to conclude that management doesn't care. I don't think that's true. Managers and developers are worried about different things.
 
-It asks them to spend money. Management prefers the fix that costs less, and an improvement that doesn't exist yet is all cost and no benefit.
+When a manager says yes to a project, they take on a liability. They want to know that it will be done, done well, and done quickly. If any of that doesn't happen, the yes starts to look like a bad decision and a bad investment of time, with their name on it. Add the deadlines they're already worrying about, and they become risk-averse. The fix that costs less wins, and nothing costs less than "not today".
 
-It asks them to take a risk. Approving your idea puts their name on it. If it fails, they're the one who said yes. Saying "not today" costs them nothing that anyone will notice.
+The developer isn't carrying any of that. They just want to make the best product possible.
 
-And it asks them to do work. They have to understand the problem, weigh the options, and defend the choice.
+So when a developer brings a big idea and asks for permission, the answer is predictable: good idea, important, not urgent. You already have your marching orders. Please don't color outside the lines.
 
-Finished work asks for none of that. The cost is already known. The risk is much smaller, because they can see it run. The decisions are already made. It's one thing to approve an idea; it's another to accept a result.
+## Show Them the Mona Lisa
+
+Now imagine a different conversation: "I colored outside the lines, and all you have to do is turn your head and look at the Mona Lisa."
+
+The question changes from "Should we risk this?" to "Can I have this?" The work is already done. The cost to the manager is close to nothing, and there's no decision left to agonize over. It's one thing to approve an idea; it's another to accept a masterpiece.
+
+They also get to count it as a win. I haven't had a manager take credit for something I built, but every manager loves being the head of the winning team. They still get their victory lap, even when it's your name on the solution. Let them take it. You both won.
 
 ## How to Do It
 
@@ -50,8 +56,4 @@ Finished work asks for none of that. The cost is already known. The risk is much
 6. **Let the Result Make the Argument**
    I once developed a feature myself while the rest of the team focused on the backlog and performance. Now it's how the team works: several features in parallel, one or two developers on each. A pattern that works is easier to adopt than a pattern that's described.
 
-## If You're the Manager
-
-Your developers have already noticed what's slow. If their ideas keep landing on "important, but not urgent", they will eventually stop bringing them to you. Give them room to fix small things without a meeting, and put your name next to theirs when they do.
-
-If you're the developer, don't wait for that. Tomorrow never gets scheduled. Build it today.
+Management will keep telling you that it's important, but not urgent. Don't argue. Go paint something, and then ask them to turn their head.
