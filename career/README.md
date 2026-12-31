@@ -7,12 +7,11 @@ Facts and work stories about Ryan Ogden, kept in plain Markdown so that a person
 
 ## Which story to use
 
-| Story                                                                            | Shows                                                           |
-| -------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [Automating the PeopleSoft update](stories/peoplesoft-update-automation.md)      | Initiative, automation, scripting, measurable time saved        |
-| [Leading Multiple Baselines](stories/multiple-baselines.md)                      | Feature leadership, architecture, client work, scope            |
-| [Improving without waiting for permission](stories/improving-without-waiting.md) | Initiative, performance, developer productivity, process change |
-| [Rescuing a feature mid-sprint](stories/rescuing-a-feature.md)                   | Accountability, working under pressure, leadership philosophy   |
+| Story                                                                       | Shows                                                         |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| [Automating the PeopleSoft update](stories/peoplesoft-update-automation.md) | Initiative, automation, scripting, measurable time saved      |
+| [Leading Multiple Baselines](stories/multiple-baselines.md)                 | Feature leadership, architecture, client work, scope          |
+| [Rescuing a feature mid-sprint](stories/rescuing-a-feature.md)              | Accountability, working under pressure, leadership philosophy |
 
 ## Rules for AI assistants
 

@@ -16,7 +16,8 @@ January 2023 to present, as of December 2026.
 - Rewrote a script that reconciles breaking changes during deployments.
 - Gave teammates technical guidance in Laravel and Vue, through code reviews and mentorship.
 - Publicly recognized teammates' contributions.
-- In 2026, parallelized the database import process and the testing pipeline, improved application performance, and changed how the team develops features. See [the story](stories/improving-without-waiting.md).
+- In 2026, took the initiative to parallelize the database import process and the testing pipeline, and improved application performance. This saved the team countless developer hours and delivered value to the client.
+- In 2026, developed a feature alone while the rest of the team focused on the backlog and performance. That pattern became the team's norm: several features in parallel, with one or two developers on each.
 
 ### Software Design Teaching Assistant, Brigham Young University (Provo, UT)
 
