@@ -49,13 +49,17 @@ They also get to count it as a win. I haven't had a manager take credit for some
 3. **Keep the Risk on Your Side**
    Make it easy to review and easy to undo. If it fails, own it. You're asking management to trust the result, so don't hand them the blame along with it.
 
-4. **Know What Isn't Yours to Decide**
-   This is not a license to go around security, the client, or production safeguards. Improve what you're already trusted to change.
+4. **Know Where the Real Lines Are**
+   This is not a license to go around security, the client, or production safeguards. It's not a license to ignore deadlines or your assigned work, either. Be a team player and deliver for the team first.
 
 5. **Hand Over Something Complete**
    Tested, documented, and ready to use. If your manager has to finish it, you've given them a proposal with extra steps.
 
 6. **Let the Result Make the Argument**
    I once developed a feature myself while the rest of the team focused on the backlog and performance. Now it's how the team works: several features in parallel, one or two developers on each. A pattern that works is easier to adopt than a pattern that's described.
+
+## Ambition Is Fuel
+
+I believe in delivering for the team. I also believe in having an ambitious vision. The two aren't in conflict: I do more work, and I do it faster, when I'm fueled by my own ambition instead of strictly by someone else's vision that was put upon me.
 
 Management will keep telling you that it's important, but not urgent. Don't argue. Go paint something, and then ask them to turn their head.
